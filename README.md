@@ -9,7 +9,7 @@ What is in the card
 - Short biography
 - Avatar image from DiceBear (SVG, no external JS required)
 - Current epoch time in milliseconds, updated every second
-- Social links: Twitter, GitHub, LinkedIn — all open in new tab with rel="noopener noreferrer"
+- Social links: Twitter, GitHub, LinkedIn (all open in new tab with rel="noopener noreferrer")
 - Hobbies list
 - Dislikes list
 
